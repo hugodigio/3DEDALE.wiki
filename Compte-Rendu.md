@@ -1,12 +1,32 @@
 # Compte Rendu
 
 ## 12 / 09 / 2018
-- création du groupe, composé de:
+
+### Création du groupe
 Alzahra Hassanein
 Mathias Hadji
 Hugo Di Giovanni
 Baptiste Faraud
 Dylan Dia
 Raphael Ostrov
-- création du GitHub
+
+### Création du GitHub
+
+### étapes 
+- Détecter les formes
+- Trouver l'axe Z
+- Suivi (ou Frame par Frame ?)
+- Site Web
+- Interface
+
+### choix de techniques
+- Utilisation de QR Code
+- Seuillage
+- 
+
+### Choix de librairie
+- OpenGL
+- OpenCV
+- Box2D
+- GLFW
 
