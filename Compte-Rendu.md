@@ -22,11 +22,12 @@
 ### choix de techniques
 - Utilisation de QR Code
 - Seuillage
-- 
+- homographie
 
 ### Choix de librairie
 - OpenGL
 - OpenCV
 - Box2D
 - GLFW
+- ZBar
 
