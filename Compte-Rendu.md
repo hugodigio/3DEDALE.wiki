@@ -43,3 +43,7 @@
 - GLFW
 - ZBar
 
+### les dépots git 
+- https://github.com/parazite13/aMAZEd
+- https://github.com/ebatsin/Aby
+
