@@ -19,16 +19,16 @@
 - Site Web
 - Interface
 
-### étapes détaillées
+### étapes détaillées:
 * Analyse d'image
      * Initialisation
-  * Positionner les coins
-  * Trouver l'axe Z
- * Suivi de l'image
+          * Positionner les coins
+          * Trouver l'axe Z
+     * Suivi de l'image
 * 3D
- * Boule
- * Murs
- * Lois de la physique
+     * Boule
+     * Murs
+     * Lois de la physique
 
 ### choix de techniques
 - Utilisation de QR Code
