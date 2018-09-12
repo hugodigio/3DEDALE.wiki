@@ -21,7 +21,7 @@
 
 ### étapes détaillées
 * Analyse d'image
- * Initialisation
+     * Initialisation
   * Positionner les coins
   * Trouver l'axe Z
  * Suivi de l'image
