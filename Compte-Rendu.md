@@ -3,12 +3,12 @@
 ## 12 / 09 / 2018
 
 ### Création du groupe
-Alzahra Hassanein
-Mathias Hadji
-Hugo Di Giovanni
-Baptiste Faraud
-Dylan Dia
-Raphael Ostrov
+- Alzahra Hassanein
+- Mathias Hadji
+- Hugo Di Giovanni
+- Baptiste Faraud
+- Dylan Dia
+- Raphael Ostrov
 
 ### Création du GitHub
 
