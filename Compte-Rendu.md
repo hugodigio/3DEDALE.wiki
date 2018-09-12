@@ -22,8 +22,9 @@
 ### étapes détaillées:
 * Analyse d'image
      * Initialisation
-          * Positionner les coins
+          * Détecter les coins
           * Trouver l'axe Z
+          * Détecter les murs
      * Suivi de l'image
 * 3D
      * Boule
