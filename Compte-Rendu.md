@@ -41,7 +41,6 @@
 - OpenCV
 - Box2D
 - GLFW
-- ZBar
 
 ### les dépots git 
 - https://github.com/parazite13/aMAZEd
