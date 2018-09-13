@@ -21,5 +21,8 @@ https://cmake.org/files/v3.12/cmake-3.12.2-win64-x64.msi
 ## OpenGL pour Ubuntu
 http://www.codebind.com/linux-tutorials/install-opengl-ubuntu-linux/
 
+## CLion
+https://www.jetbrains.com/clion/download/#section=windows
+
 ## GLFW pour Ubuntu
 https://stackoverflow.com/questions/17768008/how-to-build-install-glfw-3-and-use-it-in-a-linux-project
