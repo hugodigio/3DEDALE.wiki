@@ -17,3 +17,6 @@ https://code.visualstudio.com/docs/?dv=win64user
 
 ## CMake:
 https://cmake.org/files/v3.12/cmake-3.12.2-win64-x64.msi
+
+## OpenGL pour Ubuntu
+http://www.codebind.com/linux-tutorials/install-opengl-ubuntu-linux/
