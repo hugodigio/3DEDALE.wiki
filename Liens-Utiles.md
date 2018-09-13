@@ -26,3 +26,6 @@ https://www.jetbrains.com/clion/download/#section=windows
 
 ## GLFW pour Ubuntu
 https://stackoverflow.com/questions/17768008/how-to-build-install-glfw-3-and-use-it-in-a-linux-project
+
+## OpenCV for Windows:
+https://docs.opencv.org/2.4/doc/tutorials/introduction/windows_install/windows_install.html
