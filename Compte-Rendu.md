@@ -26,10 +26,10 @@
           * Trouver l'axe Z
           * Détecter les murs
      * Suivi de l'image
-* 3D
+* Modélisation virtuelle (3D)
      * Boule
      * Murs
-     * Lois de la physique
+* Lois de la physique
 
 ### choix de techniques
 - Utilisation de QR Code
