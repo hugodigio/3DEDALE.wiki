@@ -1,5 +1,11 @@
 # Compte Rendu
 
+## 13 / 09 / 2018
+- Configuration des librairies
+- Installation sur différents logiciels
+- Élaboration de la structure des fichiers
+- Upload de la structure de fichiers sur Git
+
 ## 12 / 09 / 2018
 
 ### Création du groupe
