@@ -1,2 +1,19 @@
 # Discord
 https://discord.gg/TmUTzrr
+
+# Installation des logiciels 
+
+## git pour windows:
+https://git-scm.com/downloads
+
+## Compilateur C/C++ pour windows:
+https://osdn.net/projects/mingw/downloads/68260/mingw-get-setup.exe/
+
+## Client linux pour Windows 10 (pour avoir une console linux sur windows, sans faire une machine virtuelle)
+https://aka.ms/wslstore
+
+## Visual Studio Code:
+https://code.visualstudio.com/docs/?dv=win64user
+
+## CMake:
+https://cmake.org/files/v3.12/cmake-3.12.2-win64-x64.msi
