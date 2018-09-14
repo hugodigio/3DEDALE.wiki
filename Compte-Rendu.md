@@ -1,5 +1,10 @@
 # Compte Rendu
 
+## 14/09/2018
+- installation de OpenCV et GLFW sous linux
+- visualisation de la caméra (branche "baptis" du git)
+- plateau de jeu en OpenGL (Murs et sphère) (branche "Alzou" sur Git)
+
 ## 13 / 09 / 2018
 - Configuration des librairies
 - Installation sur différents logiciels
