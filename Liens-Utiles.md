@@ -1,6 +1,12 @@
 # Discord
 https://discord.gg/TmUTzrr
 
+
+# Guide OpenCV
+
+## détection des formes
+https://docs.opencv.org/3.1.0/d7/da8/tutorial_table_of_content_imgproc.html
+
 # Installation des logiciels 
 
 ## git pour windows:
