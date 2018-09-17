@@ -3,6 +3,7 @@
 ## 17/08/2018
 - Detection des bords
 - Tracking
+- Amélioration du plateau de Jeu en Opengl et déplacement de la sphère (Branche "Alzou" sur Git)
 - Installation de logiciels
 
 
