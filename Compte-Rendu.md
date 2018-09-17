@@ -1,5 +1,11 @@
 # Compte Rendu
 
+## 17/08/2018
+- Detection des bords
+- Tracking
+- Installation de logiciels
+
+
 ## 14/09/2018
 - installation de OpenCV et GLFW sous linux
 - visualisation de la caméra (branche "baptis" du git)
