@@ -1,5 +1,11 @@
 # Compte Rendu
 
+## 18/08/2018
+- Tracking
+- Detection des coins du labyrinthe
+- Mouvement de la boule et apprentissage de la lib Box2D
+- Début sur GLFW
+
 ## 17/08/2018
 - Detection des bords
 - Tracking
@@ -63,4 +69,3 @@
 ### les dépots git 
 - https://github.com/parazite13/aMAZEd
 - https://github.com/ebatsin/Aby
-
