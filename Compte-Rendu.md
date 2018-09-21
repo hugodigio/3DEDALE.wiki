@@ -1,12 +1,18 @@
 # Compte Rendu
 
-## 18/08/2018
+## 21/09/2018
+- Tracking des coins en temps réel
+- Calcul de l'homographie
+- Détection des murs intérieurs du labyrinthe
+- Simplification de la détection des contours extérieurs
+
+## 18/09/2018
 - Tracking
 - Detection des coins du labyrinthe
 - Mouvement de la boule et apprentissage de la lib Box2D
 - Début sur GLFW
 
-## 17/08/2018
+## 17/09/2018
 - Detection des bords
 - Tracking
 - Amélioration du plateau de Jeu en Opengl et déplacement de la sphère (Branche "Alzou" sur Git)
@@ -18,13 +24,13 @@
 - visualisation de la caméra (branche "baptis" du git)
 - plateau de jeu en OpenGL (Murs et sphère) (branche "Alzou" sur Git)
 
-## 13 / 09 / 2018
+## 13/09/2018
 - Configuration des librairies
 - Installation sur différents logiciels
 - Élaboration de la structure des fichiers
 - Upload de la structure de fichiers sur Git
 
-## 12 / 09 / 2018
+## 12/09/2018
 
 ### Création du groupe
 - Alzahra Hassanein
