@@ -5,6 +5,9 @@
 - Calcul de l'homographie
 - Détection des murs intérieurs du labyrinthe
 - Simplification de la détection des contours extérieurs
+- physique de la boule
+- déplacement de la boule sur 2 axes en fonction de l'inclinaison du plan
+- création de murs dynamiquement en fonction d'un jeu de données indiquant leur emplacement
 
 ## 18/09/2018
 - Tracking
