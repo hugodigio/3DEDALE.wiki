@@ -1,5 +1,10 @@
 # Compte Rendu
 
+## 09/10/2018
+- Amélioration du Tracking
+- Modification de la détection initiale des bords du labyrinthe 
+- Correction de bug
+
 ## 21/09/2018
 - Tracking des coins en temps réel
 - Calcul de l'homographie
