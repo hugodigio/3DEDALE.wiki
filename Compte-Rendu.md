@@ -4,11 +4,14 @@
 - Passage du mode détection au mode tracking automatiquement
 - Amélioration de la détection des murs du labyrinthe
 - Correction de bug
+- Grouper les détections et la création des murs
 
 ## 09/10/2018
 - Amélioration du Tracking
 - Modification de la détection initiale des bords du labyrinthe 
 - Correction de bug
+- Mouvement de la boule et détection des premiers contours,
+- Déplacement dans fichiers annexes
 
 ## 21/09/2018
 - Tracking des coins en temps réel
