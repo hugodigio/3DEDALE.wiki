@@ -1,5 +1,10 @@
 # Compte Rendu
 
+## 15/10/2018
+- Passage du mode détection au mode tracking automatiquement
+- Amélioration de la détection des murs du labyrinthe
+- Correction de bug
+
 ## 09/10/2018
 - Amélioration du Tracking
 - Modification de la détection initiale des bords du labyrinthe 
