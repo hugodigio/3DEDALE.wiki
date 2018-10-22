@@ -2,6 +2,7 @@
 
 ## 22/10/2018
 - Détection des zones de début et de fin
+- Lissage des lignes détectées, optimisation détection des murs
 
 ## 15/10/2018
 - Passage du mode détection au mode tracking automatiquement
