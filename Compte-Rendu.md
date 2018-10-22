@@ -1,5 +1,8 @@
 # Compte Rendu
 
+## 22/10/2018
+- Détection des zones de début et de fin
+
 ## 15/10/2018
 - Passage du mode détection au mode tracking automatiquement
 - Amélioration de la détection des murs du labyrinthe
