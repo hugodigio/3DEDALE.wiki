@@ -1,5 +1,14 @@
 # Compte Rendu
 
+## 19/11/2018
+- Généraliser la détection de collision avec les murs
+
+## 12/11/2018
+- Correction des bugs sur la détection des murs externes
+
+## 05/11/2018
+- Uniformisation de la détection de collision et de la création des murs 
+
 ## 22/10/2018
 - Détection des zones de début et de fin
 - Lissage des lignes détectées, optimisation détection des murs
