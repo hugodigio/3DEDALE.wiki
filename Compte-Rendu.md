@@ -1,5 +1,21 @@
 # Compte Rendu
 
+## 16/12/2018
+- Implémentation de la physique des murs et de la boule 
+- Aperçu du problème de rotation des murs sur des origines différentes -> A régler avec le btCompoundShape
+
+## 10/12/2018
+- Installation de la bibliothèque BulletPhysics pour les collisions 
+- Prise en main de la bibliothèque et de la gravité de la boule
+
+## 03/12/2018
+- Installation de la bibliothèque ReactPhysics pour gérer les collisions via des boxs
+- En parallèle, essai de mimer la gravité pour la boule
+
+## 26/11/2018
+- Réglage du problème de collision des murs internes
+- A faire : Régler le changement de direction de la balle lors de collision avec les murs
+
 ## 19/11/2018
 - Généraliser la détection de collision avec les murs
 
